@@ -25,6 +25,7 @@
     font-family: "DM Sans", serif;
     font-optical-sizing: auto;
     background: #030014;
+    overflow-x:hidden
   }
 
   h1 {
@@ -50,7 +51,7 @@
 
 @layer components {
   .pattern {
-    @apply bg-hero-pattern w-full h-screen bg-center bg-cover absolute z-0;
+    @apply bg-hero-pattern w-full h-full bg-center bg-cover absolute z-0;
   }
 
   .wrapper {
@@ -85,7 +86,7 @@
     }
 
     & img {
-      @apply absolute left-2 h-5 w-5;
+      @apply absolute left-4 mt-15 mr-2 transform -translate-y-1/2 h-5 w-5;
     }
 
     & input {
